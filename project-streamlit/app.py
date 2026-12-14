@@ -1,6 +1,6 @@
 """
 My Buildathon 2 project (Streamlit)
-TODO: change this line to your project name
+TODO: 
 
 Run (terminal inside the project-streamlit folder):
     streamlit run app.py
@@ -9,6 +9,7 @@ This boilerplate already works: you type something, click Add, and it shows a li
 Keep the 7-part structure, and replace the example parts with YOUR idea.
 """
 import streamlit as st
+
 
 # ---------- 1. Page setup ----------
 # TODO: your app's name and an emoji
